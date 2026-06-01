@@ -201,7 +201,7 @@ export RECAPTION_PROVIDER="minimax"
 export MINIMAX_API_KEY="your-minimax-api-key"
 ```
 
-Uses the [MiniMax](https://www.minimax.io/) OpenAI-compatible API with the `MiniMax-M2.7` model by default. You can also use `MiniMax-M2.7-highspeed` for faster responses.
+Uses the [MiniMax](https://www.minimax.io/) OpenAI-compatible API with the `MiniMax-M3` model by default. You can also use `MiniMax-M2.7` or `MiniMax-M2.7-highspeed` for the previous generation (set via `OPENAI_COMPATIBLE_MODEL`).
 
 **Option 3: Any OpenAI-compatible API**
 

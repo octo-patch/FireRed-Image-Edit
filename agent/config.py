@@ -13,7 +13,7 @@ GEMINI_MODEL_NAME: str = os.environ.get("GEMINI_MODEL_NAME", "gemini-2.5-flash")
 # ---------------------------------------------------------------------------
 # Supported values: "gemini" (default), "openai_compatible", "minimax"
 # When set to "minimax", uses the OpenAI-compatible provider with MiniMax
-# defaults (base URL: https://api.minimax.io/v1, model: MiniMax-M2.7).
+# defaults (base URL: https://api.minimax.io/v1, model: MiniMax-M3).
 RECAPTION_PROVIDER: str = os.environ.get("RECAPTION_PROVIDER", "gemini")
 
 # ---------------------------------------------------------------------------

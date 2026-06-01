@@ -119,7 +119,7 @@ class OpenAICompatibleProvider(LLMProvider):
     - ``OPENAI_COMPATIBLE_API_KEY`` or ``MINIMAX_API_KEY``: API key.
     - ``OPENAI_COMPATIBLE_BASE_URL``: Base URL (default: MiniMax
       ``https://api.minimax.io/v1``).
-    - ``OPENAI_COMPATIBLE_MODEL``: Model name (default: ``MiniMax-M2.7``).
+    - ``OPENAI_COMPATIBLE_MODEL``: Model name (default: ``MiniMax-M3``).
     """
 
     def __init__(
@@ -141,7 +141,7 @@ class OpenAICompatibleProvider(LLMProvider):
         )
         self._model = (
             model
-            or os.environ.get("OPENAI_COMPATIBLE_MODEL", "MiniMax-M2.7")
+            or os.environ.get("OPENAI_COMPATIBLE_MODEL", "MiniMax-M3")
         )
 
     def _get_client(self) -> Any:
@@ -202,7 +202,7 @@ def get_recaption_provider() -> LLMProvider:
 
     When ``"minimax"`` is selected, the OpenAI-compatible provider is used
     with MiniMax defaults (``https://api.minimax.io/v1``, model
-    ``MiniMax-M2.7``).
+    ``MiniMax-M3``).
     """
     provider_name = os.environ.get("RECAPTION_PROVIDER", "gemini").lower()
     provider_cls = _PROVIDERS.get(provider_name)

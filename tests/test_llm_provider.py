@@ -160,7 +160,7 @@ class TestOpenAICompatibleProvider:
             provider = OpenAICompatibleProvider()
             assert provider._api_key == "mm-key"
             assert "minimax" in provider._base_url.lower()
-            assert provider._model == "MiniMax-M2.7"
+            assert provider._model == "MiniMax-M3"
 
     def test_explicit_params(self):
         provider = OpenAICompatibleProvider(

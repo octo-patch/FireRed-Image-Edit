@@ -41,7 +41,7 @@ class TestMiniMaxIntegration:
         provider = OpenAICompatibleProvider(
             api_key=os.environ["MINIMAX_API_KEY"],
             base_url="https://api.minimax.io/v1",
-            model="MiniMax-M2.7",
+            model="MiniMax-M3",
         )
         result = provider.generate(
             system_prompt="You are a helpful assistant.",
@@ -79,7 +79,7 @@ class TestMiniMaxIntegration:
         provider = OpenAICompatibleProvider(
             api_key=os.environ["MINIMAX_API_KEY"],
             base_url="https://api.minimax.io/v1",
-            model="MiniMax-M2.7",
+            model="MiniMax-M3",
         )
         # Should not raise with edge temperature values
         result = provider.generate(
